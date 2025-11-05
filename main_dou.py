@@ -30,12 +30,12 @@ except Exception:
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(name)s: %(message)s")
 
 # --- Configuration from environment (.env) ---
-BOT_TOKEN = os.getenv("BOT_TOKEN", "8460393435:AAHhk4bKT3cHyThvdre7d64XdDWEzMyaRkc")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "8450380287:AAHgScdUgydKGQ2hPT5eFVYkrYgfGixsjnY")
 OWNER_NAME = os.getenv("OWNER_NAME", "Maria")
 OWNER_URL = os.getenv("OWNER_URL", "https://example.com")
 ALLOW_RU = os.getenv("ALLOW_RU", "true").strip().lower() in ("1", "true", "yes", "y")
 
-if not BOT_TOKEN or BOT_TOKEN == "8460393435:AAHhk4bKT3cHyThvdre7d64XdDWEzMyaRkc":
+if not BOT_TOKEN or BOT_TOKEN == "8450380287:AAHgScdUgydKGQ2hPT5eFVYkrYgfGixsjnY":
     raise RuntimeError("BOT_TOKEN is not set. Create a .env with BOT_TOKEN=... or set it in your environment.")
 
 # ---------- Domain ----------
